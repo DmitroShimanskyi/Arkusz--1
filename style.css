@@ -1,0 +1,57 @@
+#all{
+    display: flex;
+    padding: 5%;
+    text-align: center;
+    margin: auto;
+    justify-content: center;
+}
+
+#left{
+    height: 700px;
+   
+   border: 1px solid;
+   border-color: black;
+    width: 300px;
+}
+
+#center{
+    height: 700px;
+     border: 1px solid;
+    border-color: black;
+    width: 800px;
+    background-color: black;
+    overflow-y: scroll;
+    overflow-x: scroll;
+}
+
+#right{
+    height: 700px;
+     border: 1px solid;
+    border-color: black;
+    width: 300px;
+}
+
+html{
+    text-align: center;
+    background-color: indigo;
+    color: white;
+}
+
+footer{
+    text-align: left;
+}
+
+ul{
+    text-align: left;
+}
+
+a{
+    color: white;
+}
+
+
+#sp{
+    background-color: orangered;
+    border-radius: 5px;
+    opacity: 90%;
+}
